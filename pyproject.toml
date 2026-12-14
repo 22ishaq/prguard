@@ -13,7 +13,7 @@ authors = [{ name = "Ishaq Ansary" }]
 dependencies = [
     "anthropic>=2.6,<3",
     "httpx>=0.28,<1",
-    "pyyaml>=6.0",
+    "pyyaml>=6.0.4",
 ]
 
 [project.optional-dependencies]
